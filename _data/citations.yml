@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-11-18'
+  last_updated: '2026-12-02'
 papers:
   nJuzaPsAAAAJ:2osOgNQ5qMEC:
     citations: 6
@@ -22,7 +22,7 @@ papers:
     title: The Rate-Distortion-Polysemanticity Tradeoff in SAEs
     year: '2026'
   nJuzaPsAAAAJ:UeHWp8X0CEIC:
-    citations: 45
+    citations: 47
     title: Language Models are Injective and Hence Invertible
     year: '2025'
   nJuzaPsAAAAJ:WF5omc3nYNoC:
@@ -42,7 +42,7 @@ papers:
     title: Do Sparse Autoencoders (SAEs) transfer across base and finetuned language models?
     year: '2025'
   nJuzaPsAAAAJ:u-x6o8ySG0sC:
-    citations: 18
+    citations: 19
     title: 'MERGE : Efficient Evolutionary Merging on Consumer-grade GPUs'
     year: '2025'
   nJuzaPsAAAAJ:u5HHmVD_uO8C:
